@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desktop-session-maintenance
-description: Maintain SigmaOS-desktop-session (system): Graphical session lifecycle, compositor selection, environment, and readiness
+description: "Maintain SigmaOS-desktop-session (system): Graphical session lifecycle, compositor selection, environment, and readiness"
 ---
 
 # SigmaOS-desktop-session Maintenance & Parity Skill
