@@ -4,7 +4,7 @@ Graphical session lifecycle, compositor selection, environment, and readiness
 
 ## Overview
 
-`SigmaOS-desktop-session` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-desktop-session` — Graphical session lifecycle, compositor selection, environment, and readiness. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
