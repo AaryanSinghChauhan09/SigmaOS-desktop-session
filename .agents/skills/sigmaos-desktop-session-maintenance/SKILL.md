@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-desktop-session` code, tests, manifes
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 3 |
 | **Provides** | "desktop-session-manager", "greeter-daemon", "xdg-portal-integration" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** Compiles and passes AAA unit tests
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** ci.yml, validate-component.yml
+- **Git State:** `main` @ 368cac1; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
