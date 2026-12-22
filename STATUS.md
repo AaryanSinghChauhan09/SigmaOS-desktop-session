@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `desktop-session-manager`, `greeter-daemon`, `xdg-portal-integration`
+- **Provides:** desktop-session-manager, greeter-daemon, xdg-portal-integration
 - **Consolidation / Suite Status:** Consolidated into suite `desktop` (`SigmaOS-desktop-environment`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)

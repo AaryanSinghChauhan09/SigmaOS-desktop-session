@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `desktop-session-manager`, `greeter-daemon`, `xdg-portal-integration`
+- **Provides:** desktop-session-manager, greeter-daemon, xdg-portal-integration
 - **Depends on:** SigmaOS-system
 
 ## What's next
