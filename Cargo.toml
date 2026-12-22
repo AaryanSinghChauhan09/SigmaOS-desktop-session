@@ -3,7 +3,7 @@ name = "sigmaos_desktop_session"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS desktop-session component SigmaOS-native component"
+description = "Graphical session lifecycle, compositor selection, environment, and readiness"
 
 [lib]
 name = "sigmaos_desktop_session"
