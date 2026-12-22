@@ -4,7 +4,7 @@ Graphical session lifecycle, compositor selection, environment, and readiness
 
 ## Component contract
 
-- **Provides:** desktop-session-manager, greeter-daemon, xdg-portal-integration
+- **Provides:** `desktop-session-manager`, `greeter-daemon`, `xdg-portal-integration`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
