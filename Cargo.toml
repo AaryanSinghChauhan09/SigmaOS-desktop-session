@@ -3,6 +3,7 @@ name = "sigmaos_desktop_session"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-session"
 description = "Graphical session lifecycle, compositor selection, environment, and readiness"
 
 [lib]
